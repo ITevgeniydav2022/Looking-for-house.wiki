@@ -2,7 +2,7 @@
 ## Описание проекта Looking for House
 
 ### Введение
-Проект Looking for House - это тестовое Spring-Boot  приложение, интегрированное с Telegram-bot, которое было создано в рамках курса "Java Developer 2.0" от SkyPro.
+Проект Looking for House - это тестовое Spring-Boot  приложение, интегрированное с Telegram-bot, которое было создано в рамках курса "Java Developer 5.0" от SkyPro.
 
 ### Использование
 1. Для использования бота, необходимо на свой смартфон установить приложением "Telegram". 
